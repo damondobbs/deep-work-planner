@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #faf9f6;
+  --foreground: #1a1a1a;
+  --accent-deep: #475569;
+  --accent-shallow: #d97706;
+  --accent-meeting: #6b7280;
+  --accent-break: #059669;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-serif), Georgia, 'Times New Roman', serif;
+}
+
+.font-mono {
+  font-family: var(--font-mono), ui-monospace, monospace;
+}
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif), Georgia, 'Times New Roman', serif;
+    font-weight: 600;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+.time-block {
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.time-block:hover {
+  filter: brightness(0.95);
+}
+
+.time-block-resize-handle {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 8px;
+  cursor: ns-resize;
+  background: transparent;
+}
+
+.time-block-resize-handle:hover {
+  background: rgba(0, 0, 0, 0.1);
+}
