@@ -5,7 +5,7 @@ import { format } from 'date-fns';
 import { useRouter } from 'next/navigation';
 import { completeShutdown } from '@/actions/shutdown';
 import { Check, ArrowRight, CheckCircle2, SkipForward } from 'lucide-react';
-import type { ShutdownEntry } from '@/db/schema';
+import type { ShutdownEntry } from '@/db';
 
 interface ShutdownClientProps {
   initialEntry: ShutdownEntry | null;

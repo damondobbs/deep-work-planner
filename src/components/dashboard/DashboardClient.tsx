@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { format } from 'date-fns';
 import { formatDuration, formatTime12Hour, BLOCK_COLORS, BLOCK_TYPE_LABELS } from '@/lib/utils';
 import { Flame, Clock, ArrowRight, CheckCircle2 } from 'lucide-react';
-import type { DailyPlan, TimeBlock } from '@/db/schema';
+import type { DailyPlan, TimeBlock } from '@/db';
 
 interface DashboardClientProps {
   initialPlan: DailyPlan | null;

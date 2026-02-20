@@ -7,7 +7,7 @@ import { createQuickTask, completeQuickTask, deleteQuickTask } from '@/actions/q
 import { Timeline } from '@/components/daily/Timeline';
 import { formatDuration, BLOCK_COLORS, BLOCK_TYPE_LABELS } from '@/lib/utils';
 import { Plus, Check, X, ChevronLeft, ChevronRight, Flame, Clock } from 'lucide-react';
-import type { DailyPlan, TimeBlock, QuickTask } from '@/db/schema';
+import type { DailyPlan, TimeBlock, QuickTask } from '@/db';
 
 interface DailyPlannerClientProps {
   initialPlan: DailyPlan | null;

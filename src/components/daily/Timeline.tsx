@@ -2,7 +2,7 @@
 
 import { useState, useCallback } from 'react';
 import { formatTime12Hour, BLOCK_COLORS } from '@/lib/utils';
-import type { TimeBlock as TimeBlockType } from '@/db/schema';
+import type { TimeBlock as TimeBlockType } from '@/db';
 import { createTimeBlock, updateTimeBlock, deleteTimeBlock, recalculateDailyPlanStats } from '@/actions/daily';
 
 const HOUR_HEIGHT = 60;

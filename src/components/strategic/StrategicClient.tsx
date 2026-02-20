@@ -12,7 +12,7 @@ import {
   deleteTask,
 } from '@/actions/strategic';
 import { Plus, ChevronDown, ChevronRight, Trash2, Pause, Play } from 'lucide-react';
-import type { Initiative, Project, Task } from '@/db/schema';
+import type { Initiative, Project, Task } from '@/db';
 
 interface StrategicClientProps {
   initialInitiatives: Initiative[];

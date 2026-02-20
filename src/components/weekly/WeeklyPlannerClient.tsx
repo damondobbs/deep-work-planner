@@ -5,7 +5,7 @@ import { format, startOfWeek, addDays } from 'date-fns';
 import { createOrUpdateWeeklyPlan } from '@/actions/weekly';
 import { formatDuration } from '@/lib/utils';
 import { Flame, Clock, Calendar, Save } from 'lucide-react';
-import type { WeeklyPlan } from '@/db/schema';
+import type { WeeklyPlan } from '@/db';
 
 interface WeeklyPlannerClientProps {
   initialPlan: WeeklyPlan | null;
